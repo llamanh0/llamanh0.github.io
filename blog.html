@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      The Cost of a Third Dimension: Why We Scaled Back to 2D — Batuhan Kılıçkan
+    </title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="wordmark">llamanh</a>
+        <div class="nav-group">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+          </ul>
+          <button
+            id="theme-toggle"
+            class="theme-btn"
+            type="button"
+            aria-label="Toggle theme"
+          ></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <article class="article">
+        <div class="article-meta">December 10, 2026 &middot; 2 min read</div>
+        <h1>The Cost of a Third Dimension: Why We Scaled Back to 2D</h1>
+
+        <div class="article-content">
+          <p>
+            Switching a game from 2D to 3D sounds straightforward until you
+            actually try it. On our Unity project, we wanted a 3D camera to give
+            the world more depth. What we underestimated was how much that extra
+            axis changes everything underneath. As the Unity User Manual notes
+            on 2D and 3D project workflows, moving into 3D alters asset
+            pipelines, lighting, physics, and camera setup all at once<a
+              href="#ref-1"
+              class="cite"
+              >[1]</a
+            >.
+          </p>
+
+          <p>
+            After a few weeks, I realized I was spending most of my time
+            troubleshooting camera angles, shaders, and import bugs instead of
+            building gameplay. Objects that took minutes to draw in 2D suddenly
+            needed modeling, UVs, and lighting passes. Testing slowed down, and
+            small ideas felt heavy to prototype. With only two of us working on
+            the game, we decided to drop 3D and move back to 2D.
+          </p>
+
+          <p>
+            Cutting weeks of work felt rough at first, and I worried we were
+            going backward. Once we returned to 2D, though, we started putting
+            playable builds together every few days again. Scope creep rarely
+            announces itself; in project management, small unplanned additions
+            quietly expand the workload until a team stalls<a
+              href="#ref-2"
+              class="cite"
+              >[2]</a
+            >. Going back to 2D kept our scope realistic and gave us a real shot
+            at finishing the game.
+          </p>
+        </div>
+
+        <section class="refs" aria-label="References">
+          <h2>References</h2>
+          <ol>
+            <li id="ref-1">
+              Unity Technologies,
+              <a
+                href="https://docs.unity3d.com/Manual/2Dor3D.html"
+                target="_blank"
+                rel="noopener noreferrer"
+                >"2D or 3D projects"</a
+              >, Unity User Manual.
+            </li>
+            <li id="ref-2">
+              Wikipedia,
+              <a
+                href="https://en.wikipedia.org/wiki/Scope_creep"
+                target="_blank"
+                rel="noopener noreferrer"
+                >"Scope creep"</a
+              >, Project Management Reference.
+            </li>
+          </ol>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Batuhan Kılıçkan</span>
+        <div class="footer-links">
+          <a
+            href="https://github.com/llamanh0"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/llamanh/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            href="https://llamanh.itch.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >itch.io</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects — Batuhan Kılıçkan</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <script>
+      if (localStorage.getItem("theme") === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="index.html" class="wordmark">llamanh</a>
+        <div class="nav-group">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+          <button
+            id="theme-toggle"
+            class="theme-btn"
+            type="button"
+            aria-label="Toggle theme"
+          ></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="page-head">
+        <h1>Projects</h1>
+        <p>
+          Playable games on itch.io and software built in C#, C/C++, and mobile.
+        </p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" type="button" data-filter="all">
+          All
+        </button>
+        <button class="filter-btn" type="button" data-filter="games">
+          Games
+        </button>
+        <button class="filter-btn" type="button" data-filter="software">
+          Software
+        </button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" data-category="games">
+          <div class="thumb">
+            <span>assets/img/soul-heisters.png</span>
+            <img
+              src="assets/img/soul-heisters.png"
+              alt="Soul Heisters screenshot"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h2>Soul Heisters</h2>
+              <span class="card-stack">Unity · Netcode</span>
+            </div>
+            <p>
+              Multiplayer 3D PvPvE spellcasting prototype built with Unity
+              Netcode for GameObjects and Unity Relay.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://llamanh.itch.io/soul-heisters"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Play ↗</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games">
+          <div class="thumb">
+            <span>assets/img/fruitninja2d.png</span>
+            <img
+              src="assets/img/fruitninja2d.png"
+              alt="FruitNinja2D screenshot"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h2>FruitNinja2D</h2>
+              <span class="card-stack">Unity · C#</span>
+            </div>
+            <p>
+              2D slicing arcade game with three levels, bomb hazards, and mouse
+              input physics.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://llamanh.itch.io/fruitninja2d"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Play ↗</a
+              >
+              <a
+                href="https://github.com/llamanh0"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source ↗</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games">
+          <div class="thumb">
+            <span>assets/img/poo-runner.png</span>
+            <img
+              src="assets/img/poo-runner.png"
+              alt="Poo Runner screenshot"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h2>Poo Runner</h2>
+              <span class="card-stack">Unity · WebGL</span>
+            </div>
+            <p>
+              Endless runner built on Chrome Dino mechanics with progressive
+              speed and obstacle spawning.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://llamanh.itch.io/poo-runner"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Play ↗</a
+              >
+              <a
+                href="https://github.com/llamanh0"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source ↗</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games">
+          <div class="thumb">
+            <span>assets/img/flappy-bird.png</span>
+            <img
+              src="assets/img/flappy-bird.png"
+              alt="Flappy Bird Clone screenshot"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h2>Flappy Bird Clone</h2>
+              <span class="card-stack">Unity · WebGL</span>
+            </div>
+            <p>
+              Compact 2D physics study focusing on input responsiveness, gravity
+              tuning, and score loops.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://llamanh.itch.io/flappy-bird"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Play ↗</a
+              >
+              <a
+                href="https://github.com/llamanh0"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source ↗</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="games">
+          <div class="thumb">
+            <span>assets/img/absolute-mask.png</span>
+            <img
+              src="assets/img/absolute-mask.png"
+              alt="The Absolute Mask screenshot"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h2>The Absolute Mask</h2>
+              <span class="card-stack">Unity · Game Jam</span>
+            </div>
+            <p>
+              2D platformer developed under a game jam deadline. Awarded 1st
+              place in the jam.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://llamanh.itch.io/the-absolute-mask"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Play ↗</a
+              >
+              <a
+                href="https://github.com/llamanh0/The-Mask"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source ↗</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div class="thumb">
+            <span>assets/img/graph-algorithm-visualizer.png</span>
+            <img
+              src="assets/img/graph-algorithm-visualizer.png"
+              alt="Graph Algorithm Visualizer screenshot"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h2>Graph Algorithm Visualizer</h2>
+              <span class="card-stack">C# · Unity</span>
+            </div>
+            <p>
+              Interactive visualizer running Dijkstra, Bellman-Ford, Prim, and
+              Kruskal step by step.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://github.com/llamanh0/Graph-Algorithm-Visualizer"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source ↗</a
+              >
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="software">
+          <div class="thumb">
+            <span>assets/img/streak-up.png</span>
+            <img
+              src="assets/img/streak-up.png"
+              alt="StreakUp mobile app screenshot"
+              loading="lazy"
+              onerror="this.remove()"
+            />
+          </div>
+          <div class="card-body">
+            <div class="card-header">
+              <h2>StreakUp</h2>
+              <span class="card-stack">Mobile · Firebase</span>
+            </div>
+            <p>
+              Habit and daily streak tracking mobile application backed by Cloud
+              Firestore.
+            </p>
+            <div class="card-actions">
+              <a
+                href="https://github.com/llamanh0/Streak-Up"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Source ↗</a
+              >
+            </div>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Batuhan Kılıçkan</span>
+        <div class="footer-links">
+          <a
+            href="https://github.com/llamanh0"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/llamanh/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            href="https://llamanh.itch.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >itch.io</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
