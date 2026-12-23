@@ -85,31 +85,35 @@
   }
 
   function initPage() {
-    const filterButtons = document.querySelectorAll(".filter-btn");
-    const cards = document.querySelectorAll(".project-card");
+    document.querySelectorAll(".filters").forEach((group) => {
+      const filterButtons = group.querySelectorAll(".filter-btn");
+      const selector = group.dataset.filterTarget || ".project-card";
+      const items = document.querySelectorAll(selector);
 
-    if (filterButtons.length && cards.length) {
-      filterButtons.forEach((button) => {
-        button.setAttribute(
-          "aria-pressed",
-          button.classList.contains("active"),
-        );
+      if (filterButtons.length && items.length) {
+        filterButtons.forEach((button) => {
+          button.setAttribute(
+            "aria-pressed",
+            button.classList.contains("active"),
+          );
 
-        button.addEventListener("click", () => {
-          const filter = button.dataset.filter;
-          filterButtons.forEach((b) => {
-            const isActive = b === button;
-            b.classList.toggle("active", isActive);
-            b.setAttribute("aria-pressed", isActive);
-          });
+          button.addEventListener("click", () => {
+            const filter = button.dataset.filter;
+            filterButtons.forEach((b) => {
+              const isActive = b === button;
+              b.classList.toggle("active", isActive);
+              b.setAttribute("aria-pressed", isActive);
+            });
 
-          cards.forEach((card) => {
-            const match = filter === "all" || card.dataset.category === filter;
-            card.classList.toggle("hidden", !match);
+            items.forEach((item) => {
+              const match =
+                filter === "all" || item.dataset.category === filter;
+              item.classList.toggle("hidden", !match);
+            });
           });
         });
-      });
-    }
+      }
+    });
 
     document.querySelectorAll(".thumb img").forEach((img) => {
       const hidePlaceholder = () => {
@@ -138,10 +142,13 @@
     const targetKey = getPageKey(targetUrl.pathname);
     document.querySelectorAll(".nav-links a").forEach((link) => {
       const linkUrl = new URL(link.href, window.location.href);
-      link.classList.toggle(
-        "active",
-        getPageKey(linkUrl.pathname) === targetKey,
-      );
+      const isCurrent = getPageKey(linkUrl.pathname) === targetKey;
+      link.classList.toggle("active", isCurrent);
+      if (isCurrent) {
+        link.setAttribute("aria-current", "page");
+      } else {
+        link.removeAttribute("aria-current");
+      }
     });
     moveIndicator(animate);
   }
@@ -256,6 +263,7 @@
 
     if (isFile && url.protocol !== "file:") return;
     if (!isFile && url.origin !== window.location.origin) return;
+    if (/\.pdf$/i.test(url.pathname)) return;
 
     const targetKey = getPageKey(url.pathname);
     if (targetKey === currentKey) {
