@@ -163,6 +163,7 @@ button:focus-visible {
   font-family: var(--font-mono);
   font-size: 0.84rem;
   color: var(--muted);
+  white-space: nowrap;
   transition: color 0.15s ease;
 }
 
@@ -208,6 +209,7 @@ button:focus-visible {
   color: var(--muted);
   width: 34px;
   height: 34px;
+  flex-shrink: 0;
   border-radius: 6px;
   display: inline-flex;
   align-items: center;
@@ -1033,10 +1035,26 @@ main.is-entering {
   }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 540px) {
   .header-inner {
-    padding-block: 0.5rem;
+    padding-block: 0.55rem;
+    row-gap: 0.25rem;
     flex-wrap: wrap;
+  }
+
+  .nav-group {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0.65rem;
+  }
+
+  .nav-links {
+    gap: 0.65rem;
+    flex-wrap: wrap;
+  }
+
+  .nav-links a {
+    font-size: 0.78rem;
   }
 }
 

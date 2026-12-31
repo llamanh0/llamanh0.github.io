@@ -142,7 +142,13 @@
     const targetKey = getPageKey(targetUrl.pathname);
     document.querySelectorAll(".nav-links a").forEach((link) => {
       const linkUrl = new URL(link.href, window.location.href);
-      const isCurrent = getPageKey(linkUrl.pathname) === targetKey;
+      const isExternal =
+        link.target === "_blank" ||
+        (targetUrl.protocol === "file:"
+          ? linkUrl.protocol !== "file:"
+          : linkUrl.origin !== targetUrl.origin);
+      const isCurrent =
+        !isExternal && getPageKey(linkUrl.pathname) === targetKey;
       link.classList.toggle("active", isCurrent);
       if (isCurrent) {
         link.setAttribute("aria-current", "page");
